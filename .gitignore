@@ -1,0 +1,94 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+.installed.cfg
+lib/
+lib64/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model checkpoints — too large for git
+checkpoints_xat_imagenet_v4/
+checkpoints_vanilla_restormer/
+checkpoints_ablation/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Saved results / analysis outputs
+abc_faithfulness_set5.pt
+multi_dataset_faithfulness.pt
+saturation_results_set5.pt
+multi_dataset_saturation.pt
+component_ablation_summary.pt
+vanilla_restormer_benchmark.pt
+attribution_baseline_comparison.pt
+*.pt
+
+# Datasets — never push these
+data/
+datasets/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lot
+*.lof
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+*~
+
+# Windows
+ehthumbs.db
+$RECYCLE.BIN/
+
+# Logs
+*.log
+logs/
+runs/
+wandb/
+SwinIR/
+SwinIR/
